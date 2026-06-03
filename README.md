@@ -64,9 +64,9 @@ SOLVER_MODEL=mistral-large-latest
 **Крок 1: Встановіть залежності для системного Python**
 Оскільки Automator часто використовує інший (системний) Python, ніж ваш звичайний термінал, спочатку відкрийте Термінал і виконайте цю команду (щоб встановити необхідні бібліотеки туди):
 ```sh
-/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -m pip install -r /Users/viktorharko/Downloads/Wrata-main/requirements_mac.txt
+/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -m pip install -r /Users/ІМЯВАШОГОМАКБУКУ/Downloads/Molfar-main/requirements_mac.txt
 ```
-*(Не забудьте змінити шлях `/Users/viktorharko/Downloads/Wrata-main`, якщо папка знаходиться в іншому місці).*
+*(Не забудьте змінити шлях `/Users/ІМЯВАШОГОМАКБУКУ/Downloads/Molfar-main`, якщо папка знаходиться в іншому місці).*
 
 **Крок 2: Створіть програму в Automator**
 1. Відкрийте стандартну програму **Automator** на Mac.
@@ -75,7 +75,7 @@ SOLVER_MODEL=mistral-large-latest
 4. Вставте наступний код (замініть шлях на свій):
 
 ```sh
-cd /Users/viktorharko/Downloads/Wrata-main
+cd /Users/ІМЯВАШОГОМАКБУКУ/Downloads/Molfar-main
 nohup /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 screen_tg.py > log.txt 2>&1 &
 ```
 *Ця команда запускає скрипт у фоні та записує всі можливі помилки чи повідомлення у файл `log.txt`.*
